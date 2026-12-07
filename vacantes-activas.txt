@@ -1,6 +1,6 @@
 VACANTES ACTIVAS — GG SEGURIDAD PRIVADA
 
-Listado vigente al 4 de diciembre de 2026. Total: 53 plazas en 30 servicios.
+Listado vigente al 7 de diciembre de 2026. Total: 50 plazas en 26 servicios.
 
 === REGLAS GENERALES DE ATENCIÓN ===
 
@@ -38,21 +38,9 @@ Referencia: A 15 Minutos de Metro Polanco
 
 Teléfono de contacto: 55 4384 0018 o 56 6219 0090
 
-Vacante: Evonick Xochimilco
+Vacante: Comodín AOC
 
 Plazas disponibles: 1
-Turno: 24X24
-Sueldo quincenal desde: 5,250.00 pesos
-Perfil: Masculino, comedor, regaderas y gimnasio incluido.
-Giro: Oficinas
-Ubicación: Coapa, Guadalupe, Tlalpan, Ciudad de México, CDMX
-Referencia: A 10 Minutos de Tren Ligero Periferico Participacion Ciudadana
-
-Teléfono de contacto: 55 4384 0018 o 56 6219 0090
-
-Vacante: AOC
-
-Plazas disponibles: 2
 Turno: 8X16
 Sueldo quincenal desde: 5,300.00 pesos
 Perfil: Solo masculino de 25 a 40 años con con conocimientos basicos en computacion y preferiblemente experiencia en seguridad industrial
@@ -62,63 +50,9 @@ Referencia: Frente al Panteon de los Rosales
 
 Teléfono de contacto: 55 4384 0018 o 56 6219 0090
 
-Vacante: Lanceta Tlalpan
+Vacante: El
 
-Plazas disponibles: 1
-Turno: 12X12 con descanso en domingo
-Sueldo quincenal desde: 5,750.00 pesos
-Perfil: Masculino 25 a 50 años
-Giro: Farmacia
-Ubicación: Tlalpan centro II, CDMX
-Referencia: 10 Minutos de Metrobus Caminero
-
-Teléfono de contacto: 55 4384 0018 o 56 6219 0090
-
-Vacante: House Inn
-
-Plazas disponibles: 1
-Turno: 12X24
-Sueldo quincenal desde: 5,750.00 pesos
-Perfil: Femenino 25 a 50 años
-Giro: Condominio
-Ubicación: Guadalupe Inn Alvaro Obregon CDMX
-Referencia: Saliendo de Metrobus Francia
-
-Teléfono de contacto: 55 4384 0018 o 56 6219 0090
-
-Vacante: Volkswagen Coyoacan
-
-Plazas disponibles: 1
-Turno: 24X25
-Sueldo quincenal desde: 5,300.00 pesos
-Perfil: Masculino 25 a 50 años
-Giro: Agencia de vehiculos
-Ubicación: Gral Anaya, Benito Juárez, Ciudad de México
-Referencia: 10 Minutos de Metro Coyoacan
-
-Teléfono de contacto: 55 4384 0018 o 56 6219 0090
-
-Vacante: Giant Motors
-
-Plazas disponibles: 1
-Turno: 24X24
-Sueldo quincenal desde: 5,550.00 pesos
-Perfil: Solo masculino de 28 a 40
-Giro: Taller mecanico
-Ubicación: Lomas de Memetla Cuajimalpa de Morelos CDMX
-Referencia: A 5 Minutos de la Universidad Ibero
-
-Teléfono de contacto: 55 4384 0018 o 56 6219 0090
-
-Vacante: Bodegon Fito
-
-Plazas disponibles: 1
-Turno: 24X24
-Sueldo quincenal desde: 5,250.00 pesos
-Perfil: Solo masculino de 25 a 40
-Giro: Fabrica de alimentos
-Ubicación: Venustiano Carranza CDMX
-Referencia: Cerca de Metro Mixiuhca
+Plazas disponibles: 2
 
 Teléfono de contacto: 55 4384 0018 o 56 6219 0090
 
@@ -129,7 +63,7 @@ Oficina de reclutamiento para Estado de México: zona norte, Base Norte: Calle C
 
 Vacante: Santul Planta
 
-Plazas disponibles: 2
+Plazas disponibles: 1
 Turno: 24X24
 Sueldo quincenal desde: 5,250.00 pesos
 Perfil: Femenil
@@ -177,7 +111,7 @@ Teléfono de contacto: 55 2736 4441 o 55 2327 8010
 
 Vacante: Disan México
 
-Plazas disponibles: 3
+Plazas disponibles: 1
 Turno: 8X16
 Sueldo quincenal desde: 5,750.00 pesos
 Perfil: Guardia varonil
@@ -216,7 +150,7 @@ Teléfono de contacto: 56 6687 9724 o 56 6989 6506
 
 Vacante: RCO — Casetas Leon-Aguascalientes
 
-Plazas disponibles: 7
+Plazas disponibles: 10
 Turno: 24X24 (sueldo semanal)
 Sueldo quincenal desde: 2,900.00 pesos
 Perfil: Sexo indistinto, de 22 a 55 años
@@ -234,7 +168,7 @@ Sueldo quincenal desde: 5,750.00 pesos
 Perfil: Masculino, de 22 a 55 años
 Giro: Automotriz
 Ubicación: Blvd. Mariano Escobedo, Leon, Guanajuato
-Referencia: Enfrente de Educem de Mariano Escobedo
+Referencia: Enfrente de Educem de Mariano Escobedo, Antes de Llegar a Blvd. Cervantes Saavedra
 
 Teléfono de contacto: 56 6687 9724 o 56 6989 6506
 
@@ -246,7 +180,7 @@ Sueldo quincenal desde: 5,750.00 pesos
 Perfil: Masculino, de 22 a 55 años
 Giro: Automotriz
 Ubicación: Blvd. Delta, Leon, Guanajuato
-Referencia: Enfrente de Bodega Aurrera de Blvd. Delta
+Referencia: A Contra Esquina de Bodega Aurrera de Blvd. Delta, Entre Calle Epsilon y Delta
 
 Teléfono de contacto: 56 6687 9724 o 56 6989 6506
 
@@ -297,33 +231,45 @@ Plazas disponibles: 1
 Turno: 8X16
 Sueldo quincenal desde: 5,750.00 pesos
 Perfil: Mixto, de 20 a 50 años
-Giro: Transportes
+Giro: Industria de alimentos procesados y deshidratados
 Ubicación: Carr. Querétaro, Tequisquiapan, Qro
 Referencia: Carretera Villagran-Celaya
 
 Teléfono de contacto: 595 124 7365 o 595 124 7499
 
-Vacante: Jefe de Servicio - Mahle (Reemplazo)
+Vacante: Transportes TELO
 
-Plazas disponibles: 1
-Turno: 12X12 (lunes a jueves)
+Plazas disponibles: 2
+Turno: 24X24
 Sueldo quincenal desde: 6,500.00 pesos
-Perfil: Mixto, de 20 a 50 años
-Giro: Fabricante de componentes y sistemas para la industria automotriz
-Ubicación: Parque Industrial Amistad, Apaseo el Grande, Gto
-Referencia: Parque Industrial Amistad, Bajío
+Perfil: Hombres, de 20 a 50 años
+Giro: Transportes
+Ubicación: Anillo Vial II, Cumbres de Conin, Segunda Secc. de Conín, Qro
+Referencia: Cerca de Conin
 
 Teléfono de contacto: 595 124 7365 o 595 124 7499
 
-Vacante: Mahle
+Vacante: Mexamerik
 
 Plazas disponibles: 1
 Turno: 12X24
-Sueldo quincenal desde: 5,750.00 pesos
+Sueldo quincenal desde: 6,500.00 pesos
 Perfil: Mixto, de 20 a 50 años
-Giro: Fabricante de componentes y sistemas para la industria automotriz
-Ubicación: Parque Industrial Amistad, Apaseo el Grande, Gto
-Referencia: Parque Industrial Amistad, Bajío
+Giro: Transportes
+Ubicación: Camino Viejo al Carmen, San Miguel la Piedad, Qro
+Referencia: San Miguel, La Piedad
+
+Teléfono de contacto: 595 124 7365 o 595 124 7499
+
+Vacante: Vibracoustic Vesta (Jefa de Servicio)
+
+Plazas disponibles: 1
+Turno: 12X12
+Sueldo quincenal desde: 7,500.00 pesos
+Perfil: Mixto, de 20 a 50 años
+Giro: Fabricacion de autopartes y componentes para el control de ruidos y vibraciones
+Ubicación: Vesta Park, Queretaro, Qro
+Referencia: Dentro del Parqie Industrial
 
 Teléfono de contacto: 595 124 7365 o 595 124 7499
 
@@ -457,6 +403,6 @@ Por ahora NO hay vacantes activas en Veracruz.
 Oficina de reclutamiento para Veracruz: Av. Ricardo Flores Magón 1005-1063, Col. Ignacio Zaragoza, CP 91910, Veracruz, Ver.
 Si el candidato vive en Veracruz: dígale con claridad que por el momento no hay vacantes en su zona ni en zonas cercanas, que puede llamar al 55 2751 5732 para preguntar si se abre alguna. No le ofrezca vacantes de otros estados como si estuvieran cerca. Si pregunta dónde sí hay, dígale los estados con vacantes y aclárele que quedan lejos de su zona.
 
-GG Seguridad Privada · Listado de vacantes activas · Actualizado el 4 de diciembre de 2026 a las 18:27 h
+GG Seguridad Privada · Listado de vacantes activas · Actualizado el 7 de diciembre de 2026 a las 11:24 h
 
 Horario de todas las oficinas de reclutamiento: lunes a viernes de 9:00 a 19:00 hrs. Sábados y domingos de 9:00 a 14:00 hrs. De preferencia con cita, que se agenda al teléfono de reclutamiento de la región.
