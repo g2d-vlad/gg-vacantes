@@ -1,6 +1,6 @@
 VACANTES ACTIVAS — GG SEGURIDAD PRIVADA
 
-Listado vigente al 7 de diciembre de 2026. Total: 50 plazas en 26 servicios.
+Listado vigente al 11 de diciembre de 2026. Total: 49 plazas en 25 servicios.
 
 === REGLAS GENERALES DE ATENCIÓN ===
 
@@ -27,17 +27,6 @@ Listado vigente al 7 de diciembre de 2026. Total: 50 plazas en 26 servicios.
 Contacto de reclutamiento para CDMX: 55 4384 0018 o 56 6219 0090
 Oficina de reclutamiento para CDMX: Eje 6 Sur Tintoreto 100, Col. Ciudad de los Deportes, Benito Juárez, CP 03710, Ciudad de México (a dos cuadras del Metro San Antonio)
 
-Vacante: Grupo Proyecto
-
-Plazas disponibles: 1
-Turno: 8X16
-Sueldo quincenal desde: 5,500.00 pesos
-Perfil: Masculino 25 a 50 años
-Giro: Oficinas
-Referencia: A 15 Minutos de Metro Polanco
-
-Teléfono de contacto: 55 4384 0018 o 56 6219 0090
-
 Vacante: Comodín AOC
 
 Plazas disponibles: 1
@@ -50,28 +39,10 @@ Referencia: Frente al Panteon de los Rosales
 
 Teléfono de contacto: 55 4384 0018 o 56 6219 0090
 
-Vacante: El
-
-Plazas disponibles: 2
-
-Teléfono de contacto: 55 4384 0018 o 56 6219 0090
-
 === ESTADO DE MÉXICO ===
 
 Contacto de reclutamiento para Estado de México: 55 2736 4441 o 55 2327 8010
 Oficina de reclutamiento para Estado de México: zona norte, Base Norte: Calle Convento de Christi No. 11, Col. Jardines de Santa Mónica, Tlalnepantla; zona oriente (Nezahualcóyotl, Chimalhuacán, Ixtapaluca, Ecatepec): la de CDMX, Eje 6 Sur Tintoreto 100, Col. Ciudad de los Deportes, Benito Juárez
-
-Vacante: Santul Planta
-
-Plazas disponibles: 1
-Turno: 24X24
-Sueldo quincenal desde: 5,250.00 pesos
-Perfil: Femenil
-Giro: Zona industrial
-Ubicación: San Lorenzo Rio Tenco, Cuautitlán Izcalli, Méx
-Referencia: En la calle del Hospital San Rafael, a 5 minutos del hospital
-
-Teléfono de contacto: 55 2736 4441 o 55 2327 8010
 
 Vacante: Autotek
 
@@ -97,26 +68,38 @@ Referencia: Frente alameda norte y technopareque
 
 Teléfono de contacto: 55 2736 4441 o 55 2327 8010
 
-Vacante: Polaquimia
+Vacante: Gerdau la Presa
 
 Plazas disponibles: 1
-Turno: 24X24
+Turno: 2X2X2
 Sueldo quincenal desde: 5,500.00 pesos
-Perfil: Guardia varonil
-Giro: CEDIS zona industrial
-Ubicación: San Pedro Xal, Ecatepec de Morelos, Méx
-Referencia: Cerca de Nissan Santa Clara
+Perfil: Indistinto
+Giro: Planta
+Ubicación: Industrial la Presa, Tlalnepantla, Méx
+Referencia: Cerca de parque "cri-cri"
 
 Teléfono de contacto: 55 2736 4441 o 55 2327 8010
 
-Vacante: Disan México
+Vacante: Medistik
 
 Plazas disponibles: 1
-Turno: 8X16
+Turno: 12X24
 Sueldo quincenal desde: 5,750.00 pesos
+Perfil: Indistinto
+Giro: CEDIS
+Ubicación: Santiaguito, Tultitlán de Mariano Escobedo, Méx
+Referencia: A 5 Minutos del Antirrabico de Tultitlan
+
+Teléfono de contacto: 55 2736 4441 o 55 2327 8010
+
+Vacante: Sgs
+
+Plazas disponibles: 1
+Turno: 12X24
+Sueldo quincenal desde: 5,000.00 pesos
 Perfil: Guardia varonil
-Giro: Distribución de productos quimicos
-Ubicación: Naucalpan de Juarez
+Giro: Almacen
+Ubicación: Naucalpan de Juárez, Méx
 Referencia: A 5 Minutos de la 1Ro de Mayo
 
 Teléfono de contacto: 55 2736 4441 o 55 2327 8010
@@ -124,7 +107,7 @@ Teléfono de contacto: 55 2736 4441 o 55 2327 8010
 Vacante: Reclutamiento
 
 Plazas disponibles: 1
-Turno: L-S
+Turno: Lunes a Sábado
 Sueldo mensual: 15,000.00 pesos
 Perfil: Indistinto
 Ubicación: Av. Convento de Corpus Cristi, Jardines de Santa Monica
@@ -191,7 +174,7 @@ Oficina de reclutamiento para Querétaro: Paseo de los Enamorados 155, Zona Dos 
 
 Vacante: Bridgestone Calamanda
 
-Plazas disponibles: 2
+Plazas disponibles: 3
 Turno: 12X24
 Sueldo quincenal desde: 6,000.00 pesos
 Perfil: Hombres, de 20 a 50 años
@@ -201,27 +184,39 @@ Referencia: Carretera Federal 57, México-Querétaro
 
 Teléfono de contacto: 595 124 7365 o 595 124 7499
 
-Vacante: Bridgestone PIQ
+Vacante: Plaza Premium
 
 Plazas disponibles: 1
-Turno: 12X24
+Turno: 12X12
 Sueldo quincenal desde: 6,000.00 pesos
-Perfil: Hombres, de 20 a 50 años
+Perfil: Mixto, de 20 a 50 años
 Giro: Fabricante de llantas
 Ubicación: Parque Industrial Querétaro
 Referencia: Carretera Querétaro-San Luis Potosí
 
 Teléfono de contacto: 595 124 7365 o 595 124 7499
 
-Vacante: Premium Outlets
+Vacante: Industria Plástica de Querétaro
+
+Plazas disponibles: 1
+Turno: 24X24
+Sueldo quincenal desde: 6,000.00 pesos
+Perfil: Hombres, de 20 a 50 años
+Giro: Industria manufacturera
+Ubicación: Qro
+Referencia: Villas de la Estancia
+
+Teléfono de contacto: 595 124 7365 o 595 124 7499
+
+Vacante: Plaza Antea
 
 Plazas disponibles: 1
 Turno: 12X12
 Sueldo quincenal desde: 6,000.00 pesos
 Perfil: Mixto, de 20 a 50 años
 Giro: Plaza comercial
-Ubicación: Carretera Cuota, Qro
-Referencia: Carretera Querétaro - Celaya
+Ubicación: P.º de la República, Jurica, Santiago de Querétaro, Qro
+Referencia: Jurica
 
 Teléfono de contacto: 595 124 7365 o 595 124 7499
 
@@ -403,6 +398,6 @@ Por ahora NO hay vacantes activas en Veracruz.
 Oficina de reclutamiento para Veracruz: Av. Ricardo Flores Magón 1005-1063, Col. Ignacio Zaragoza, CP 91910, Veracruz, Ver.
 Si el candidato vive en Veracruz: dígale con claridad que por el momento no hay vacantes en su zona ni en zonas cercanas, que puede llamar al 55 2751 5732 para preguntar si se abre alguna. No le ofrezca vacantes de otros estados como si estuvieran cerca. Si pregunta dónde sí hay, dígale los estados con vacantes y aclárele que quedan lejos de su zona.
 
-GG Seguridad Privada · Listado de vacantes activas · Actualizado el 7 de diciembre de 2026 a las 11:24 h
+GG Seguridad Privada · Listado de vacantes activas · Actualizado el 11 de diciembre de 2026 a las 11:52 h
 
 Horario de todas las oficinas de reclutamiento: lunes a viernes de 9:00 a 19:00 hrs. Sábados y domingos de 9:00 a 14:00 hrs. De preferencia con cita, que se agenda al teléfono de reclutamiento de la región.
