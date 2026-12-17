@@ -1,10 +1,10 @@
 VACANTES ACTIVAS — GG SEGURIDAD PRIVADA
 
-Listado vigente al 14 de diciembre de 2026. Total: 49 plazas en 25 servicios.
+Listado vigente al 17 de diciembre de 2026. Total: 50 plazas en 28 servicios.
 
 === REGLAS GENERALES DE ATENCIÓN ===
 
-- Todos los sueldos son QUINCENALES (cada 15 días), no mensuales.
+- Los sueldos son QUINCENALES (cada 15 días), no mensuales. La única excepción son las vacantes que dicen SEMANAL: esas se pagan cada semana.
 - NUNCA rechazar a un candidato por distancia. Presentar las vacantes más cercanas a su municipio y dejar que el candidato decida.
 - NUNCA descalificar por un documento faltante. Se orienta al candidato y se le invita a presentarse igual.
 - Documentos indispensables: INE vigente, Constancia de Situación Fiscal y Certificado de secundaria, en original (las copias las saca reclutamiento). Si le falta alguno, puede presentarse igual y comentárselo al reclutador.
@@ -20,7 +20,7 @@ Listado vigente al 14 de diciembre de 2026. Total: 49 plazas en 25 servicios.
 - Si le preguntan dónde hay vacantes, conteste con los estados que sí tienen: CDMX, Estado de México, Guanajuato (plaza León), Querétaro, Jalisco (plaza Guadalajara), Morelos, Hidalgo (Ciudad Sahagún) y Toluca (Estado de México). No repita una respuesta que ya dio.
 - Nunca presente como cercana una vacante de una zona lejana ni invente opciones.
 - Solo se ofrecen vacantes de guardia. Si alguien pide trabajo de oficina, ventas o administrativo, dele el 55 4384 0018.
-- Si alguien busca trabajo de supervisor, ofrézcale las de la sección VACANTES DE SUPERVISOR y regístrelo igual con QUIERO APLICAR. Nunca se las ofrezca a quien busca trabajo de guardia.
+- Por ahora no hay vacantes de supervisor. A quien busque trabajo de supervisor dígale que por ahora no hay y dele el 55 4384 0018.
 
 === CDMX ===
 
@@ -133,13 +133,25 @@ Teléfono de contacto: 56 6687 9724 o 56 6989 6506
 
 Vacante: RCO — Casetas Leon-Aguascalientes
 
-Plazas disponibles: 10
+Plazas disponibles: 5
 Turno: 24X24 (sueldo semanal)
 Sueldo quincenal desde: 2,900.00 pesos
 Perfil: Sexo indistinto, de 22 a 55 años
 Giro: Carretera
 Ubicación: Casetas Leon-Aguascalientes
 Referencia: Autopista Leon-Aguascalientes
+
+Teléfono de contacto: 56 6687 9724 o 56 6989 6506
+
+Vacante: Cremeria Mariana
+
+Plazas disponibles: 1
+Turno: LUNES A SABADO DE 9AM A 6 PM
+Sueldo quincenal desde: 5,400.00 pesos
+Perfil: Masculino, de 22 a 55 años
+Giro: Alimenticio
+Ubicación: San Felipe de Jesus
+Referencia: Calle Sion Pasando el Blvd. Vicente Valtierra
 
 Teléfono de contacto: 56 6687 9724 o 56 6989 6506
 
@@ -157,7 +169,7 @@ Teléfono de contacto: 56 6687 9724 o 56 6989 6506
 
 Vacante: O'reilly — Blvd. Delta
 
-Plazas disponibles: 3
+Plazas disponibles: 1
 Turno: 12X24
 Sueldo quincenal desde: 5,750.00 pesos
 Perfil: Masculino, de 22 a 55 años
@@ -184,42 +196,6 @@ Referencia: Carretera Federal 57, México-Querétaro
 
 Teléfono de contacto: 595 124 7365 o 595 124 7499
 
-Vacante: Plaza Premium
-
-Plazas disponibles: 1
-Turno: 12X12
-Sueldo quincenal desde: 6,000.00 pesos
-Perfil: Mixto, de 20 a 50 años
-Giro: Fabricante de llantas
-Ubicación: Parque Industrial Querétaro
-Referencia: Carretera Querétaro-San Luis Potosí
-
-Teléfono de contacto: 595 124 7365 o 595 124 7499
-
-Vacante: Industria Plástica de Querétaro
-
-Plazas disponibles: 2
-Turno: 24X24
-Sueldo quincenal desde: 6,000.00 pesos
-Perfil: Hombres, de 20 a 50 años
-Giro: Industria manufacturera
-Ubicación: Qro
-Referencia: Villas de la Estancia
-
-Teléfono de contacto: 595 124 7365 o 595 124 7499
-
-Vacante: Wanzl (Nocturno)
-
-Plazas disponibles: 1
-Turno: 12X12
-Sueldo quincenal desde: 6,500.00 pesos
-Perfil: Hombres, de 20 a 50 años
-Giro: Fabricación de equipamiento comercial, productos metálicos y soluciones para logística e industria
-Ubicación: Queretaro, Qro
-Referencia: Parque Internacional Aeropuerto Querétaro
-
-Teléfono de contacto: 595 124 7365 o 595 124 7499
-
 Vacante: Herdez
 
 Plazas disponibles: 1
@@ -227,7 +203,7 @@ Turno: 8X16
 Sueldo quincenal desde: 5,750.00 pesos
 Perfil: Mixto, de 20 a 50 años
 Giro: Industria de alimentos procesados y deshidratados
-Ubicación: Carr. Querétaro, Tequisquiapan, Qro
+Ubicación: Villagrán, Gto
 Referencia: Carretera Villagran-Celaya
 
 Teléfono de contacto: 595 124 7365 o 595 124 7499
@@ -244,24 +220,12 @@ Referencia: Cerca de Conin
 
 Teléfono de contacto: 595 124 7365 o 595 124 7499
 
-Vacante: Mexamerik
-
-Plazas disponibles: 1
-Turno: 12X24
-Sueldo quincenal desde: 6,500.00 pesos
-Perfil: Mixto, de 20 a 50 años
-Giro: Transportes
-Ubicación: Camino Viejo al Carmen, San Miguel la Piedad, Qro
-Referencia: San Miguel, La Piedad
-
-Teléfono de contacto: 595 124 7365 o 595 124 7499
-
-Vacante: Vibracoustic Vesta (Jefa de Servicio)
+Vacante: Vibracoustic Vesta (Jefe de Servicio)
 
 Plazas disponibles: 1
 Turno: 12X12
 Sueldo quincenal desde: 7,500.00 pesos
-Perfil: Mixto, de 20 a 50 años
+Perfil: Mixto, de 25 a 50 años
 Giro: Fabricacion de autopartes y componentes para el control de ruidos y vibraciones
 Ubicación: Vesta Park, Queretaro, Qro
 Referencia: Dentro del Parqie Industrial
@@ -285,27 +249,99 @@ Referencia: Tepatitlan 1 Hora de Guadalajara, Macrolibramiento .
 
 Teléfono de contacto: 55 2858 7489 o 55 9911 1057
 
-Vacante: Gerdau
+Vacante: Ccl Jefe de Servicio
 
 Plazas disponibles: 1
-Turno: 12X24
-Sueldo quincenal desde: 7,000.00 pesos
-Perfil: Indistinto 25 a 50 años
-Giro: Chatarrera
-Ubicación: Lomas de Tlaquepaque
-Referencia: Lazaro Cardenas, Lomas de Tlaquepaque
+Turno: 9 horas 5 dias a la semana
+Sueldo SEMANAL (se paga cada semana, no quincenal): 3,616.67 pesos
+Perfil: Indistinto 25 a 45 años
+Giro: Empresa manufacturera
+Ubicación: Carretera Guadalajara Nogales
+Referencia: Pinar de la Venta del Astillero, Zapopan
 
 Teléfono de contacto: 55 2858 7489 o 55 9911 1057
 
-Vacante: Fleximatic
+Vacante: Jefe de Turno
+
+Plazas disponibles: 3
+Turno: 12X24
+Sueldo SEMANAL (se paga cada semana, no quincenal): 3,266.67 pesos
+Perfil: Indistinto 25 a 45 años
+Giro: Empresa manufacturera
+Ubicación: Carretera Guadalajara Nogales
+Referencia: Pinar de la Venta del Astillero, Zapopan
+
+Teléfono de contacto: 55 2858 7489 o 55 9911 1057
+
+Vacante: Monitorista
+
+Plazas disponibles: 3
+Turno: 12X24
+Sueldo SEMANAL (se paga cada semana, no quincenal): 3,266.67 pesos
+Perfil: Indistinto 25 a 45 años
+Giro: Empresa manufacturera
+Ubicación: Carretera Guadalajara Nogales
+Referencia: Pinar de la Venta del Astillero, Zapopan
+
+Teléfono de contacto: 55 2858 7489 o 55 9911 1057
+
+Vacante: Caseteros
+
+Plazas disponibles: 3
+Turno: 12X24
+Sueldo SEMANAL (se paga cada semana, no quincenal): 3,091.67 pesos
+Perfil: Indistinto 25 a 45 años
+Giro: Empresa manufacturera
+Ubicación: Carretera Guadalajara Nogales
+Referencia: Pinar de la Venta del Astillero, Zapopan
+
+Teléfono de contacto: 55 2858 7489 o 55 9911 1057
+
+Vacante: Filtros
 
 Plazas disponibles: 1
 Turno: 12X12
-Sueldo quincenal desde: 6,250.00 pesos
-Perfil: Masculino
-Giro: Empresa de plasticos
-Ubicación: Av Camino Real a Colima
-Referencia: Cerca de Centro Sur
+Sueldo SEMANAL (se paga cada semana, no quincenal): 3,091.67 pesos
+Perfil: Indistinto 25 a 45 años
+Giro: Empresa manufacturera
+Ubicación: Carretera Guadalajara Nogales
+Referencia: Pinar de la Venta del Astillero, Zapopan
+
+Teléfono de contacto: 55 2858 7489 o 55 9911 1057
+
+Vacante: Embarques
+
+Plazas disponibles: 1
+Turno: 12X12
+Sueldo SEMANAL (se paga cada semana, no quincenal): 3,091.67 pesos
+Perfil: Indistinto 25 a 45 años
+Giro: Empresa manufacturera
+Ubicación: Carretera Guadalajara Nogales
+Referencia: Pinar de la Venta del Astillero, Zapopan
+
+Teléfono de contacto: 55 2858 7489 o 55 9911 1057
+
+Vacante: Interiores
+
+Plazas disponibles: 1
+Turno: 12X12
+Sueldo SEMANAL (se paga cada semana, no quincenal): 3,091.67 pesos
+Perfil: Indistinto 25 a 45 años
+Giro: Empresa manufacturera
+Ubicación: Carretera Guadalajara Nogales
+Referencia: Pinar de la Venta del Astillero, Zapopan
+
+Teléfono de contacto: 55 2858 7489 o 55 9911 1057
+
+Vacante: Cubredescanso
+
+Plazas disponibles: 1
+Turno: 12X12
+Sueldo SEMANAL (se paga cada semana, no quincenal): 3,091.67 pesos
+Perfil: Indistinto 25 a 45 años
+Giro: Empresa manufacturera
+Ubicación: Carretera Guadalajara Nogales
+Referencia: Pinar de la Venta del Astillero, Zapopan
 
 Teléfono de contacto: 55 2858 7489 o 55 9911 1057
 
@@ -360,20 +396,6 @@ Referencia: Con direccion a Xonacatlan
 
 Teléfono de contacto: 55 2891 6840
 
-=== VACANTES DE SUPERVISOR (NO SON DE GUARDIA) ===
-
-Solo para quien busca trabajo de supervisor. Se registra igual, con QUIERO APLICAR; en la vacante del registro escriba "Supervisor" y el nombre del servicio.
-
-Vacante: Supervisor (Querétaro)
-
-Plazas disponibles: 1
-Turno: 12X12
-Sueldo mensual: 15,000.00 pesos
-Perfil: Hombre, de 30 a 50 años
-Ubicación: Zona dos extendida, Balaustradas, Santiago de Querétaro, Qro
-
-Teléfono de contacto: 595 124 7365 o 595 124 7499
-
 === MICHOACÁN (MORELIA) ===
 
 Por ahora NO hay vacantes activas en Michoacán (Morelia).
@@ -398,6 +420,6 @@ Por ahora NO hay vacantes activas en Veracruz.
 Oficina de reclutamiento para Veracruz: Av. Ricardo Flores Magón 1005-1063, Col. Ignacio Zaragoza, CP 91910, Veracruz, Ver.
 Si el candidato vive en Veracruz: dígale con claridad que por el momento no hay vacantes en su zona ni en zonas cercanas, que puede llamar al 55 2751 5732 para preguntar si se abre alguna. No le ofrezca vacantes de otros estados como si estuvieran cerca. Si pregunta dónde sí hay, dígale los estados con vacantes y aclárele que quedan lejos de su zona.
 
-GG Seguridad Privada · Listado de vacantes activas · Actualizado el 14 de diciembre de 2026 a las 18:08 h
+GG Seguridad Privada · Listado de vacantes activas · Actualizado el 17 de diciembre de 2026 a las 16:01 h
 
 Horario de todas las oficinas de reclutamiento: lunes a viernes de 9:00 a 19:00 hrs. Sábados y domingos de 9:00 a 14:00 hrs. De preferencia con cita, que se agenda al teléfono de reclutamiento de la región.
