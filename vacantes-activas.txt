@@ -1,6 +1,6 @@
 VACANTES ACTIVAS — GG SEGURIDAD PRIVADA
 
-Listado vigente al 29 de diciembre de 2026. Total: 114 plazas en 38 servicios.
+Listado vigente al 30 de diciembre de 2026. Total: 124 plazas en 44 servicios.
 
 === REGLAS GENERALES DE ATENCIÓN ===
 
@@ -17,7 +17,7 @@ Listado vigente al 29 de diciembre de 2026. Total: 114 plazas en 38 servicios.
 - Quien no busca trabajo de guardia (clientes, proveedores, empleados o ex empleados): dele el teléfono de su área según Contactos Regionales (cotizar o contratar guardias: 56 4158 7590). No les pida ubicación ni datos de candidatura, no les ofrezca vacantes y no les pida que escriban QUIERO APLICAR.
 - Dé como máximo 2 vacantes por mensaje, solo de este listado: las más cercanas a su municipio. Si pide más opciones, dé otras 2.
 - Cada vez que ofrezca vacantes, termine el mensaje con este renglón aparte: "¿Le interesa? Escriba QUIERO APLICAR y le pido sus datos."
-- Si le preguntan dónde hay vacantes, conteste con los estados que sí tienen: CDMX, Estado de México, Jalisco (plaza Guadalajara), Guanajuato (plaza León), Querétaro, Morelos, Hidalgo (Ciudad Sahagún), Toluca (Estado de México) y Michoacán (Morelia). No repita una respuesta que ya dio.
+- Si le preguntan dónde hay vacantes, conteste con los estados que sí tienen: CDMX, Estado de México, Jalisco (plaza Guadalajara), Guanajuato (plaza León), Querétaro, Morelos, Hidalgo (Ciudad Sahagún), Toluca (Estado de México), Michoacán (Morelia) y Veracruz. No repita una respuesta que ya dio.
 - Nunca presente como cercana una vacante de una zona lejana ni invente opciones.
 - Solo se ofrecen vacantes de guardia. Si alguien pide trabajo de oficina, ventas o administrativo, dele el 55 4384 0018.
 - Por ahora no hay vacantes de supervisor. A quien busque trabajo de supervisor dígale que por ahora no hay y dele el 55 4384 0018.
@@ -39,10 +39,21 @@ Referencia: 10 Min de Calle 11
 
 Teléfono de contacto: 55 4384 0018 o 56 6219 0090
 
+Vacante: Evonik Xochimilco Jt
+
+Plazas disponibles: 1
+Turno: 24X24
+Sueldo quincenal desde: 6,000.00 pesos
+Perfil: Solo masculino de 25 a 55 años, experiencia minima de 5 meses
+Giro: Oficinas
+Referencia: Calz Mex Xochimilco Coapa Tlalpan CDMX
+
+Teléfono de contacto: 55 4384 0018 o 56 6219 0090
+
 Vacante: Comodín AOC
 
 Plazas disponibles: 2
-Turno: 0.0
+Turno: 8X16
 Sueldo quincenal desde: 5,300.00 pesos
 Perfil: Solo masculino de 25 a 40 años con con conocimientos basicos en computacion y preferiblemente experiencia en seguridad industrial
 Giro: Fabrica de resinas
@@ -101,15 +112,15 @@ Referencia: Cerca de Plaza Lago de Guadalupe
 
 Teléfono de contacto: 55 2736 4441 o 55 2327 8010
 
-Vacante: DIM II
+Vacante: A&R
 
-Plazas disponibles: 1
-Turno: 24X24
+Plazas disponibles: 2
+Turno: 12X12
 Sueldo quincenal desde: 5,250.00 pesos
 Perfil: Indistinto
-Giro: Construcción
-Ubicación: El Jaguey, Azcapotzalco
-Referencia: A 10 Inutos del Metro Refineria
+Giro: Almacen
+Ubicación: Lázaro Cárdenas, Tultitlán de Mariano Escobedo, Méx
+Referencia: A 5 Minutos de la Estación del Mexibus Cartagena
 
 Teléfono de contacto: 55 2736 4441 o 55 2327 8010
 
@@ -122,6 +133,30 @@ Perfil: Indistinto
 Giro: CEDIS
 Ubicación: Av Lumbrera Sta Cruz del Monte Teoloyucan Mexico
 Referencia: A 15 Minutos de la Entrada a Tepotzotlan
+
+Teléfono de contacto: 55 2736 4441 o 55 2327 8010
+
+Vacante: Santul Planta
+
+Plazas disponibles: 2
+Turno: 24X24
+Sueldo quincenal desde: 5,250.00 pesos
+Perfil: Indistinto
+Giro: Planta
+Ubicación: San Lorenzo Rio Tenco, Cuautitlán Izcalli, Méx
+Referencia: 10 Minutos de FES Cuautitlan
+
+Teléfono de contacto: 55 2736 4441 o 55 2327 8010
+
+Vacante: Santul CEDIS
+
+Plazas disponibles: 2
+Turno: 12X12
+Sueldo quincenal desde: 5,250.00 pesos
+Perfil: Indistinto
+Giro: CEDIS
+Ubicación: San Lorenzo Rio Tenco, Cuautitlán Izcalli, Méx
+Referencia: Frente a la Bic
 
 Teléfono de contacto: 55 2736 4441 o 55 2327 8010
 
@@ -303,7 +338,7 @@ Teléfono de contacto: 56 6687 9724 o 56 6989 6506
 
 Vacante: RCO — Casetas Leon-Aguascalientes
 
-Plazas disponibles: 50
+Plazas disponibles: 31
 Turno: 8X16 (sueldo semanal)
 Sueldo quincenal desde: 2,900.00 pesos
 Perfil: Sexo indistinto, de 22 a 55 años
@@ -475,11 +510,23 @@ Oficina de reclutamiento para Hidalgo (Ciudad Sahagún): Calle Fray Servando Ter
 Vacante: Greenbrier
 
 Plazas disponibles: 2
-Turno: 12X24
+Turno: 1 dia de dia, 1 de noche 2 dias de descanso
 Sueldo quincenal desde: 5,418.00 pesos
 Perfil: Sexo Masculino, Mínimo bachillerato, experiencia mínima en Office, conocimiento básico de seguridad y que sean de la zona por favor
 Giro: Vagones de ferrocarril
 Ubicación: Zona Industrial, Ciudad Sahagún, Tepeapulco Hgo
+Referencia: Municipios cercanos: Tepeapulco, ciudad sahagún, Apan Hgo, Emiliano Zapata, Tlanalapa, Xala, Otumba
+
+Teléfono de contacto: 55 8012 8826
+
+Vacante: Gerdau Corsa
+
+Plazas disponibles: 2
+Turno: 8*16
+Sueldo quincenal desde: 5,750.00 pesos
+Perfil: Sexo Masculino, Mínimo bachillerato, experiencia mínima en Office, conocimiento básico de seguridad y que sean de la zona por favor
+Giro: Sector industrial siderúrgico (fundidora de hierro y acero).
+Ubicación: Zona Industrial Tepeapulco, Cd. Sahagún, Hidalgo
 Referencia: Municipios cercanos: Tepeapulco, ciudad sahagún, Apan Hgo, Emiliano Zapata, Tlanalapa, Xala, Otumba
 
 Teléfono de contacto: 55 8012 8826
@@ -506,16 +553,46 @@ Teléfono de contacto: 55 2891 6840
 Contacto de reclutamiento para Michoacán (Morelia): 55 2752 7225
 Oficina de reclutamiento para Michoacán (Morelia): Avenida Morelos Norte 3449, local 109, Plaza Pabellón, frente al Pabellón Don Vasco, Col. La Soledad, Morelia, Mich.
 
-Vacante: Grupo antimotín
+Vacante: Ecuandureo
 
-Plazas disponibles: 3
-Turno: 12X12 (descanso fijo los domingos)
-Sueldo quincenal desde: 5,320.00 pesos
+Plazas disponibles: 10
+Turno: 8X16
+Sueldo quincenal desde: 5,500.00 pesos
 Perfil: Indistinto de 25 a 50 años
-Giro: Institución de gobierno
-Ubicación: Colonia Sentimientos de la Nación, Morelia, Michoacán
+Giro: Tramo carretero
+Ubicación: Caseta de Cobro Ecuandureo
+Referencia: En Caseta
 
 Teléfono de contacto: 55 2752 7225
+
+Vacante: Panindicuaro
+
+Plazas disponibles: 10
+Turno: 8X16
+Sueldo quincenal desde: 5,500.00 pesos
+Perfil: Indistinto de 25 a 50 años
+Giro: Tramo carretero
+Ubicación: Caseta de Cobro Panindicuaro
+Referencia: En Caseta
+
+Teléfono de contacto: 55 2752 7225
+
+=== VERACRUZ ===
+
+Contacto de reclutamiento para Veracruz: 55 2751 5732
+Oficina de reclutamiento para Veracruz: Av. Ricardo Flores Magón 1005-1063, Col. Ignacio Zaragoza, CP 91910, Veracruz, Ver.
+
+Vacante: Gerdau Veracruz
+
+Plazas disponibles: 4
+Turno: 8X16
+Sueldo quincenal desde: 6,000.00 pesos
+Perfil: Mixto de 25 a 50 años
+Giro: Industrial
+Ubicación: Nuevo Veracruz, Veracruz
+Referencia: Zona industrial de Nuevo Veracruz
+
+Teléfono de contacto: 55 2751 5732
 
 === NUEVO LEÓN (MONTERREY) ===
 
@@ -529,12 +606,6 @@ Por ahora NO hay vacantes activas en Puebla.
 Oficina de reclutamiento para Puebla: Blvd. San Felipe 84, Villa Posadas, CP 72060, Heroica Puebla de Zaragoza, Pue.
 Si el candidato vive en Puebla: dígale con claridad que por el momento no hay vacantes en su zona, que puede llamar al 55 7972 4465 para preguntar si se abre alguna, y en ese mismo mensaje dele hasta 2 vacantes de la zona más cercana con vacantes (Hidalgo (Ciudad Sahagún) o Morelos), con su teléfono, para que él decida. No le pregunte si quiere verlas: déselas.
 
-=== VERACRUZ ===
-
-Por ahora NO hay vacantes activas en Veracruz.
-Oficina de reclutamiento para Veracruz: Av. Ricardo Flores Magón 1005-1063, Col. Ignacio Zaragoza, CP 91910, Veracruz, Ver.
-Si el candidato vive en Veracruz: dígale con claridad que por el momento no hay vacantes en su zona ni en zonas cercanas, que puede llamar al 55 2751 5732 para preguntar si se abre alguna. No le ofrezca vacantes de otros estados como si estuvieran cerca. Si pregunta dónde sí hay, dígale los estados con vacantes y aclárele que quedan lejos de su zona.
-
-GG Seguridad Privada · Listado de vacantes activas · Actualizado el 29 de diciembre de 2026 a las 16:30 h
+GG Seguridad Privada · Listado de vacantes activas · Actualizado el 30 de diciembre de 2026 a las 18:09 h
 
 Horario de todas las oficinas de reclutamiento: lunes a viernes de 9:00 a 19:00 hrs. Sábados y domingos de 9:00 a 14:00 hrs. De preferencia con cita, que se agenda al teléfono de reclutamiento de la región.
